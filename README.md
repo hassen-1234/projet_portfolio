@@ -2,6 +2,7 @@
 
 <div dir="rtl">
 <a href="README_en.md">English</a> | <a href="README_fr.md">Français</a>
+<br><br>
 </div>
 
 موقع محفظة أعمال (Portfolio) عصري وعالي الأداء تم بناؤه باستخدام **Next.js** و **Tailwind CSS** و **Framer Motion**.
