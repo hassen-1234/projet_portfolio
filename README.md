@@ -25,21 +25,33 @@
 
 لتشغيل هذا المشروع محلياً، اتبع الخطوات التالية:
 
-1. **استنساخ المستودع**:
+- **استنساخ المستودع**:
    ```bash
    git clone https://github.com/hassen-1234/projet_portfolio.git
    cd projet_portfolio
    ```
 
-2. **تثبيت التبعيات**:
+- **تثبيت التبعيات**:
    ```bash
    npm install
    ```
 
-3. **تشغيل خادم التطوير**:
+- **تشغيل خادم التطوير**:
    ```bash
    npm run dev
    ```
 
-4. **فتح المتصفح**:
+- **فتح المتصفح**:
    قم بزيارة [http://localhost:3000](http://localhost:3000) لمشاهدة النتيجة.
+
+## معاينة
+
+![](screenshot/1.png)
+
+![](screenshot/2.png)
+
+![](screenshot/3.png)
+
+![](screenshot/4.png)
+
+![](screenshot/5.png)
